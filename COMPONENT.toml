@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-sas"
+version = "0.1.0"
+category = "data-science"
+description = "SAS statistical analytics runtime bridge for SigmaOS"
