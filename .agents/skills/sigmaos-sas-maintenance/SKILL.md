@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sas-maintenance
-description: Maintain SigmaOS-sas (system): SAS statistical analytics runtime bridge for SigmaOS
+description: "Maintain SigmaOS-sas (system): SAS statistical analytics runtime bridge for SigmaOS"
 ---
 
 # SigmaOS-sas Maintenance & Parity Skill
